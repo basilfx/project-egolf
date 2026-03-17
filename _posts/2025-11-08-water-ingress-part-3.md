@@ -99,7 +99,7 @@ the other side has the same problem, it is likely that this is a manufacturing
 defect. On internet forums, I have not been able to find similar cases, but
 then again: not everybody removes the trim pieces and checks for water ingress.
 
-[part 1][p1] - [part 2][p2] - part 3 - [part 4][p4]
+[part 1][p1] - [part 2][p2] - part 3 - [part 4][p4] - [part 5][p5]
 
 [1]: {% post_url 2025-08-12-water-ingress-part-2 %}
 [2]: https://www.youtube.com/watch?v=SBHLYS6hNXg
@@ -108,3 +108,4 @@ then again: not everybody removes the trim pieces and checks for water ingress.
 [p2]: {% post_url 2025-08-12-water-ingress-part-2 %}
 [p3]: {% post_url 2025-11-08-water-ingress-part-3 %}
 [p4]: {% post_url 2026-02-03-water-ingress-part-4 %}
+[p5]: {% post_url 2026-03-18-water-ingress-part-5 %}
