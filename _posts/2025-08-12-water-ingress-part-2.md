@@ -48,7 +48,8 @@ I don't think this will solve the problem, but at least one more thing I can
 rule out. I will monitor it over time, given that autumn is coming, with more
 and heavier rain. And maybe, I can get some help of a garden hose.
 
-[part 1][p1] - part 2 - [part 3][p3] - [part 4][p4] - [part 5][p5]
+[part 1][p1] - part 2 - [part 3][p3] - [part 4][p4] - [part 5][p5] -
+[part 6][p6]
 
 [1]: {% post_url 2025-07-18-water-ingress-part-1 %}
 [2]: {% post_url 2025-07-04-installing-dynamic-tail-lights-part-3 %}
@@ -59,3 +60,4 @@ and heavier rain. And maybe, I can get some help of a garden hose.
 [p3]: {% post_url 2025-11-08-water-ingress-part-3 %}
 [p4]: {% post_url 2026-02-03-water-ingress-part-4 %}
 [p5]: {% post_url 2026-03-18-water-ingress-part-5 %}
+[p6]: {% post_url 2026-04-01-water-ingress-part-6 %}
