@@ -113,3 +113,8 @@ and versions installed, so check the labels in VCDS and write down the original
 values before you change anything.
 
 The remaining work is to mount the trailer hitch, but that is for part 2.
+
+part 1 - [part 2][p2]
+
+[p1]: {% post_url 2026-07-04-installing-a-trailer-hitch-part-1 %}
+[p2]: {% post_url 2026-07-11-installing-a-trailer-hitch-part-2 %}

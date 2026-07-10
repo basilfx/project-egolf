@@ -37,7 +37,7 @@ So here is the list of mods I want to do:
 * Dynamic tail lights ([part 1][k1], [part 2][k2], [part 3][k3])
 * USB-C instead of USB-A
 * e-Sound pedestrian warning system ([part 1][l1], [part 2][l2], [part 3][l3], [part 4][l4], [part 5][l5])
-* Install a trailer hitch ([part 1][m1])
+* Install a trailer hitch ([part 1][m1], [part 2][m2])
 
 Of course, there will also be the [necessary][z1] [coding][z2] and adaptions.
 You can find the full autoscan and adaption channel mappings referred to in the
@@ -74,6 +74,7 @@ posts [here][z3] and [here][z4].
 [l4]: {% post_url 2025-08-23-e-sound-system-part-4 %}
 [l5]: {% post_url 2025-10-18-e-sound-system-part-5 %}
 [m1]: {% post_url 2026-07-04-installing-a-trailer-hitch-part-1 %}
+[m2]: {% post_url 2026-07-11-installing-a-trailer-hitch-part-2 %}
 
 [z1]: {% post_url 2025-05-04-22-degrees-is-too-hot %}
 [z2]: {% post_url 2025-05-14-list-of-small-changes %}
