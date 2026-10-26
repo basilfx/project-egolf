@@ -39,6 +39,7 @@ So here is the list of mods I want to do:
 * e-Sound pedestrian warning system ([part 1][l1], [part 2][l2], [part 3][l3], [part 4][l4], [part 5][l5])
 * Install a trailer hitch ([part 1][m1], [part 2][m2])
 * Improve the rubber grommets ([here][n1])
+* CarPlay on the Active Info Display ([here][o1])
 
 Of course, there will also be the [necessary][z1] [coding][z2] and adaptions.
 You can find the full autoscan and adaption channel mappings referred to in the
@@ -77,6 +78,7 @@ posts [here][z3] and [here][z4].
 [m1]: {% post_url 2026-07-04-installing-a-trailer-hitch-part-1 %}
 [m2]: {% post_url 2026-07-11-installing-a-trailer-hitch-part-2 %}
 [n1]: {% post_url 2026-09-28-rubber-grommet-improvements %}
+[o1]: {% post_url 2026-10-27-carplay-on-active-info-display %}
 
 [z1]: {% post_url 2025-05-04-22-degrees-is-too-hot %}
 [z2]: {% post_url 2025-05-14-list-of-small-changes %}
