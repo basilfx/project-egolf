@@ -1,0 +1,15 @@
+---
+layout: page
+title: Search
+permalink: /search/
+sitemap: false
+---
+<link rel="stylesheet" href="{{ '/pagefind/pagefind-component-ui.css' | relative_url }}">
+<script type="module" src="{{ '/pagefind/pagefind-component-ui.js' | relative_url }}"></script>
+
+<pagefind-config bundle-path="{{ '/pagefind/' | relative_url }}"></pagefind-config>
+<pagefind-input></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+
+<noscript>Searching requires JavaScript.</noscript>

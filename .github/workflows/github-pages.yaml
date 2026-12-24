@@ -41,6 +41,9 @@ jobs:
           JEKYLL_ENV: production
         run: bundle exec jekyll build
 
+      - name: Create search index
+        run: npx --yes pagefind@1.6.0 --site _site
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
 

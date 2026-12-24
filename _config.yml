@@ -9,9 +9,22 @@ timezone: "Europe/Amsterdam"
 remote_theme: "jekyll/minima@4de3223"
 
 plugins:
+  - jekyll-archives
   - jekyll-feed
   - jekyll-responsive-image
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+# The search index is created after the build, so Jekyll has to keep it.
+keep_files:
+  - pagefind
+
+jekyll-archives:
+  enabled:
+    - tags
+  layout: tag
+  permalinks:
+    tag: /tags/:name/
 
 sass:
   quiet_deps: true
@@ -20,6 +33,11 @@ sass:
 
 minima:
   show_excerpts: true
+
+  nav_pages:
+    - about.markdown
+    - tags.html
+    - search.html
 
   social_links:
    - title: GitHub

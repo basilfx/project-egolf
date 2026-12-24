@@ -1,0 +1,14 @@
+---
+layout: page
+title: Tags
+permalink: /tags/
+---
+<ul style="columns: 12em;">
+  {%- assign tags = site.tags | sort %}
+  {%- for tag in tags %}
+  <li>
+    <a href="{{ '/tags/' | append: tag[0] | append: '/' | relative_url }}">{{ tag[0] }}</a>
+    ({{ tag[1].size }})
+  </li>
+  {%- endfor %}
+</ul>
