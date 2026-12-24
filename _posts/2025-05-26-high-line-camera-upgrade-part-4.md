@@ -9,8 +9,6 @@ The quality is much better, especially in the dark. Here are two pictures
 before and after. Notice how the brick lines are much more detailed. The
 viewing angles are also different.
 
-https://forum.obdeleven.com/thread/18480/mk7-6c-rvc-parkpilot-combination?page=1&scrollTo=78099
-
 {% responsive_image path: "assets/posts/2025-05-26/camera-before.jpeg" alt: "Low-line camera image quality (approximately 0.3 megapixels)." %}
 
 {% responsive_image path: "assets/posts/2025-05-26/camera-after.jpeg" alt: "High-line camera image quality (approximately 1.3 megapixels)." %}
@@ -169,12 +167,12 @@ axle.
 Because the camera was prepared with a dataset for a Passat B8, the
 calibration must be done in ODIS-S with the Passat B8 selected. Calibration
 itself is a guided function, and will ask for the camera height, the
-distance from the calibration target border to the rear axle and the height
-of the calibration target.
+distance from the [calibration target][4] border to the rear axle and the
+height of the calibration target.
 
 I used 810 mm for the height and 1 mm for the height of the calibration
 target. The distance to the rear axle will differ, but you need to add
-415 mm according to [this][4] source, because the Passat B8 has a longer
+415 mm according to [this][5] source, because the Passat B8 has a longer
 trunk.
 
 {% responsive_image path: "assets/posts/2025-05-26/camera-calibration-1.jpeg" alt: "VAS6350 properly placed for calibration." %}
@@ -191,16 +189,17 @@ did not calibrate it on a flat surface. The result is good enough for now
 and the fault in the camera module is gone. I checked the red stop line,
 and it at a comfortable distance.
 
-{% responsive_image path: "assets/posts/2025-05-26/camera-calibration-4.jpeg" alt: "Bbaby stroller at the red line on camera image." %}
+{% responsive_image path: "assets/posts/2025-05-26/camera-calibration-4.jpeg" alt: "Baby stroller at the red line on camera image to check the red stop line." %}
 
-{% responsive_image path: "assets/posts/2025-05-26/camera-calibration-5.jpeg" alt: "Baby stroller position behind the vehicle." %}
+{% responsive_image path: "assets/posts/2025-05-26/camera-calibration-5.jpeg" alt: "Baby stroller positioned behind the vehicle." %}
 
 [part 1][p1] - [part 2][p2] - [part 3][p3] - part 4 - [part 5][p5]
 
 [1]: https://www.youtube.com/watch?v=RKf2JdayPwI
 [2]: {% post_url 2025-05-25-high-line-camera-upgrade-part-3 %}
-[3]: {% post_url 2025-05-23-vas6350-taping-28-pieces-of-paper-together %}
-[4]: https://www.drive2.ru/l/652145911153035624/
+[3]: https://forum.obdeleven.com/thread/18480/mk7-6c-rvc-parkpilot-combination?page=1&scrollTo=78099
+[4]: {% post_url 2025-05-23-vas6350-taping-28-pieces-of-paper-together %}
+[5]: https://www.drive2.ru/l/652145911153035624/
 
 [p1]: {% post_url 2025-05-13-high-line-camera-upgrade-part-1 %}
 [p2]: {% post_url 2025-05-19-high-line-camera-upgrade-part-2 %}
