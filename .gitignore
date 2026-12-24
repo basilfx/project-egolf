@@ -3,5 +3,4 @@ _site
 .jekyll-metadata
 .sass-cache
 assets/resized
-Gemfile.lock
 vendor

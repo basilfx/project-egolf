@@ -4,7 +4,7 @@ description: >-
 baseurl: "/project-egolf"
 url: ""
 
-remote_theme: "jekyll/minima@0b7ca6b"
+remote_theme: "jekyll/minima@4de3223"
 
 plugins:
   - jekyll-feed

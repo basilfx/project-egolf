@@ -8,3 +8,8 @@ group :jekyll_plugins do
   gem "jekyll-remote-theme"
   gem 'jekyll-seo-tag'
 end
+
+# Jekyll and RMagick depend on these gems, but Ruby does not include them by
+# default anymore.
+gem "bigdecimal"
+gem "observer"
