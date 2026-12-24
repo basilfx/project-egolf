@@ -2,7 +2,7 @@
 layout: post
 title: TPMS and camera preparation
 date: 2025-05-24 00:00:00 +0200
-tags: rear-view-camera, tpms, wiring
+tags: [rear-view-camera, tpms, wiring, can-bus, retrofit]
 ---
 Both the TPMS sensor and high-line rear view camera require additional wiring.
 The TPMS sensor requires four additional wires (CAN high, CAN low, 12V, and

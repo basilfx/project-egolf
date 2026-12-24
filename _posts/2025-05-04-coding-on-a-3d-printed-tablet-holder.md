@@ -2,7 +2,7 @@
 layout: post
 title: Coding on a 3D printed tablet holder
 date: 2025-05-04 01:00:00 +0200
-tags: vcds, 3d-printing
+tags: [vcds, 3d-printing, coding]
 ---
 I have spent quite some time sitting in the car, coding the vehicle with a
 laptop on my lap. Even with the seat moved to its furthest position, it was

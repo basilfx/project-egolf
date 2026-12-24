@@ -2,7 +2,7 @@
 layout: post
 title: Bumper protection
 date: 2025-05-13 00:00:00 +0200
-tags: exterior, protection, retrofit
+tags: [exterior, protection, retrofit]
 ---
 I know the car is not new. The rear bumper has some scratches due to hauling
 stuff over the bumper. Preventing further damage is easy by installing a bumper

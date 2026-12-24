@@ -2,7 +2,7 @@
 layout: post
 title: Active Info Display (part 2)
 date: 2025-05-16 00:00:00 +0200
-tags: active-info-display, retrofit, gateway
+tags: [active-info-display, retrofit, gateway, autoscan, component-protection]
 ---
 Today I visited the shop that would perform the installation of the Active Info
 Display for me. There were simply too many hurdles I would have to overcome to

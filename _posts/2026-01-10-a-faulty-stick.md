@@ -2,7 +2,7 @@
 layout: post
 title: A faulty stick
 date: 2026-01-10 00:00:00 +0100
-tags: fault-finding, open-circuit
+tags: [troubleshooting, open-circuit, repair, wiring]
 ---
 When I bought this car, I did not sign up for so many problems. Yes, the
 car is not new, but it should not have all these troubles. Previously, it was

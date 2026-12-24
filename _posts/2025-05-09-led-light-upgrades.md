@@ -2,7 +2,7 @@
 layout: post
 title: LED light upgrades
 date: 2025-05-09 00:00:00 +0200
-tags: lighting, interior, retrofit
+tags: [lighting, interior, retrofit, trunk]
 ---
 The e-Golf uses LED lighting in almost every area. Only two places still used
 halogen lights: the glove box and the trunk.

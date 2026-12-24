@@ -2,7 +2,7 @@
 layout: post
 title: Battery control unit software update
 date: 2025-05-12 00:00:00 +0200
-tags: software-update, charger, troubleshooting
+tags: [firmware-update, charging, troubleshooting, battery, warranty]
 ---
 Today the car got repaired under warranty. They applied the software update
 for the battery control unit (J966, or block BD), replaced a relay that could

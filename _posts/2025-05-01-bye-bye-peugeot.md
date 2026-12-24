@@ -2,7 +2,7 @@
 layout: post
 title: Bye bye, Peugeot
 date: 2025-05-01 00:00:00 +0200
-tags: e-golf, delivery, peugeot
+tags: [e-golf, delivery, peugeot, vcds, autoscan]
 ---
 Today I was finally able to pick up the car. As part of the deal, I sold my
 Peugeot 206+ to the dealer. That made today the final day I drove that car.

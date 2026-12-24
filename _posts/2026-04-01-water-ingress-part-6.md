@@ -2,7 +2,7 @@
 layout: post
 title: Water ingress (part 6)
 date: 2026-04-01 00:00:00 +0200
-tags: water-ingress, leaks, water
+tags: [water-ingress, leaks, water, repair]
 ---
 This is the last one in this series, and just a quick one.
 

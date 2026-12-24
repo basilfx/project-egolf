@@ -2,7 +2,7 @@
 layout: post
 title: The list of mods
 date: 2025-04-23 00:00:00 +0200
-tags: retrofitting, car-mods
+tags: [retrofit, car-mods]
 ---
 It is still a little over a week before the car is ready for pickup, but that
 has not stopped me from looking into the possible modifications I can do. There

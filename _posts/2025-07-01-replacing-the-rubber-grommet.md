@@ -2,7 +2,7 @@
 layout: post
 title: Replacing the rubber grommet
 date: 2025-07-01 00:00:00 +0200
-tags: trunk, repaire, rubber-grommet
+tags: [trunk, repair, rubber-grommet, wiring]
 ---
 When I [ran][1] additional wires for the high-line camera, I ran the CAN bus
 wires via the left rubber grommet that connects the trunk lid to the body. The

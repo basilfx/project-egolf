@@ -2,7 +2,7 @@
 layout: post
 title: e-Sound system (part 2)
 date: 2025-07-22 00:00:00 +0200
-tags: e-sound, retrofit, pedestrian-warning, pws
+tags: [e-sound, retrofit, pedestrian-warning, pws, wiring, esc]
 ---
 Now that I verified that the e-Sound system would work [yesterday][1], and that
 the ESC/ASR button would work as well [two weeks ago][2], I could start with

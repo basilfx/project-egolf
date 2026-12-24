@@ -2,7 +2,7 @@
 layout: post
 title: Installing dynamic tail lights (part 2)
 date: 2025-06-14 00:00:00 +0200
-tags: tail-lights, dynamic, retrofit
+tags: [tail-lights, dynamic, retrofit]
 ---
 I decided to buy the retrofit kit with part number `5G1 052 200 C`. As
 explained [last week][1], this is an official kit provided by Volkswagen for

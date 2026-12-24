@@ -2,7 +2,7 @@
 layout: post
 title: High-line camera upgrade (part 4)
 date: 2025-05-26 00:00:00 +0200
-tags: rear-view-camera, retrofit
+tags: [rear-view-camera, retrofit, coding, calibration, vas6350, can-bus]
 ---
 I got the new camera working, including actuating the servo motor of the logo.
 The quality is much better, especially in the dark. Here are two pictures

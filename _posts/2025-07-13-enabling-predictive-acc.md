@@ -2,7 +2,7 @@
 layout: post
 title: Enabling predictive ACC
 date: 2025-07-13 00:00:00 +0200
-tags: predictive-acc, acc, pacc
+tags: [predictive-acc, acc, pacc, odis-e, odis-s, coding, component-protection]
 ---
 The predictive ACC (pACC) is a feature that allows the car to adapt its speed
 based on the road ahead, using data from the navigation system. This feature

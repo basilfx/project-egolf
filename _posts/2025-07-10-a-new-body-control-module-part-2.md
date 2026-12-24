@@ -2,7 +2,7 @@
 layout: post
 title: A new body control module (part 2)
 date: 2025-07-10 00:00:00 +0200
-tags: bcm, test-bench, odis-s, ambient-lighting
+tags: [bcm, test-bench, odis-s, ambient-lighting, firmware-update, autoscan]
 ---
 In the [previous][1] part I connected a new body control module (BCM) to my
 test bench. I was able to power it, access it and flash different firmwares. In

@@ -2,7 +2,7 @@
 layout: post
 title: Tire pressure monitoring system (part 3)
 date: 2025-06-15 00:00:00 +0200
-tags: tpms, retrofit
+tags: [tpms, retrofit, 3d-printing]
 ---
 I received new tire pressure monitoring sensors from AliExpress. I was a bit
 hesitant to buy new ones from AliExpress or eBay given my previous experience

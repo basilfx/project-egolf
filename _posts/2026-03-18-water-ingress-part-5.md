@@ -2,7 +2,7 @@
 layout: post
 title: Water ingress (part 5)
 date: 2026-03-18 00:00:00 +0100
-tags: water-ingress, leaks, water
+tags: [water-ingress, leaks, water, trunk, repair]
 ---
 In [part 4][p4] I mentioned that the local dealer could not reproduce the
 water ingress, which I could. I presented them with the new evidence, and I

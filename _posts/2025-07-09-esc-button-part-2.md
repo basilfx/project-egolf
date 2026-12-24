@@ -2,7 +2,7 @@
 layout: post
 title: ESC button (part 2)
 date: 2025-07-09 00:00:00 +0200
-tags: esc, asr, button, retrofit
+tags: [esc, asr, button, retrofit, wiring]
 ---
 I stated in the previous part that I would probably test the wiring before
 installing the button. Today I added a wire to the ABS pump connector, to see

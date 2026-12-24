@@ -2,7 +2,7 @@
 layout: post
 title: High-line camera upgrade (part 2)
 date: 2025-05-19 00:00:00 +0200
-tags: rear-view-camera, retrofit, odis-e
+tags: [rear-view-camera, retrofit, odis-e, test-bench]
 ---
 I had less luck preparing the fake TPMS sensor [yesterday][1]. That did not
 stop me from trying it today with the high-line camera. I hooked up the camera

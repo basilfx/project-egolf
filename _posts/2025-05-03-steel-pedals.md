@@ -2,7 +2,7 @@
 layout: post
 title: Steel pedals
 date: 2025-05-03 00:00:00 +0200
-tags: pedals, retrofit, interior, retrofit
+tags: [pedals, retrofit, interior]
 ---
 When you buy a Golf GTD, GTE, GTI, or R-line spec car, you will receive much
 nicer looking pedals. My e-Golf did not come with them, but they are very easy

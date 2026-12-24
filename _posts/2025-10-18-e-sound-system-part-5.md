@@ -2,7 +2,7 @@
 layout: post
 title: e-Sound system (part 5)
 date: 2025-10-18 00:00:00 +0200
-tags: e-sound, retrofit, pedestrian-warning, pws
+tags: [e-sound, retrofit, pedestrian-warning, pws, wiring]
 ---
 The only step I still had to do, was to crimp a proper connector onto the
 wiring loom that goes to the e-Sound module. The e-Sound speaker can be reached

@@ -2,7 +2,7 @@
 layout: post
 title: High-line camera upgrade (part 5)
 date: 2025-06-29 00:00:00 +0200
-tags: rear-view-camera, retrofit
+tags: [rear-view-camera, retrofit, 3d-printing, wiring]
 ---
 Although I have been using the high-line rear view camera for a while now, I
 still had to finalize the wiring. The eight-pin connector (T8aj) needed power,

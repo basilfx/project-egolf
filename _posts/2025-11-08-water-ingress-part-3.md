@@ -2,7 +2,7 @@
 layout: post
 title: Water ingress (part 3)
 date: 2025-11-08 00:00:00 +0100
-tags: water-ingress, leaks, water
+tags: [water-ingress, leaks, water, trunk, troubleshooting, warranty]
 ---
 Like I stated in [part 2][1] of this series, I already predicted that the water
 ingress would not be solved with just replacing the drain tube. Autumn came,

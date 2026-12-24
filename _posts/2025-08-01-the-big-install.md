@@ -2,7 +2,7 @@
 layout: post
 title: The big install
 date: 2025-08-01 00:00:00 +0200
-tags: e-sound, ambient-lighting, esc, asr, button, retrofit
+tags: [e-sound, ambient-lighting, esc, asr, button, retrofit, wiring]
 ---
 This post is actually a summary of the last weeks. I have spent an enormous
 amount of time to finalizing the wiring for the many retrofits I have tested

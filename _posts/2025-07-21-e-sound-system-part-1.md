@@ -2,7 +2,7 @@
 layout: post
 title: e-Sound system (part 1)
 date: 2025-07-21 00:00:00 +0200
-tags: e-sound, retrofit, pedestrian-warning, pws
+tags: [e-sound, retrofit, pedestrian-warning, pws, wiring]
 ---
 The name of the e-Sound system makes it sound like it is a sound upgrade for
 the car. But is actually a pedestrian warning system (PWS, or AVAS). It is a

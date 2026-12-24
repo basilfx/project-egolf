@@ -2,7 +2,7 @@
 layout: post
 title: Water ingress (part 2)
 date: 2025-08-12 00:00:00 +0200
-tags: water-ingress, leaks, water
+tags: [water-ingress, leaks, water, trunk, repair]
 ---
 This isn't a topic I would want to write a second part about. Fortunately, this
 time it isn't back in the trunk. In fact, I checked the trunk a few times since

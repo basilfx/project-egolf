@@ -2,7 +2,7 @@
 layout: post
 title: Installing a trailer hitch (part 1)
 date: 2026-07-04 00:00:00 +0200
-tags: trailer-hitch, towing, retrofit
+tags: [trailer-hitch, towing, retrofit, wiring, vcds, coding]
 ---
 I start with a disclaimer: the e-Golf is not allowed to tow a trailer. The car
 is not designed for this, and (at least in The Netherlands) it never was

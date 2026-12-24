@@ -2,7 +2,7 @@
 layout: post
 title: Replacing the exterior temperature sensor
 date: 2025-05-13 02:00:00 +0200
-tags: retrofit, temperature-sensor, hvac, vcds, coding
+tags: [retrofit, temperature-sensor, hvac, vcds, coding]
 ---
 The HVAC air intake on the Golf is equipped with only a 'simple' temperature
 sensor, while the more expensive models have a combined temperature AND

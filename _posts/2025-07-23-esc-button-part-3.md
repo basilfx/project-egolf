@@ -2,7 +2,7 @@
 layout: post
 title: ESC button (part 3)
 date: 2025-07-23 00:00:00 +0200
-tags: esc, asr, button, retrofit
+tags: [esc, asr, button, retrofit, e-sound]
 ---
 Since I also want to retrofit the [pedestrian warning system][1] (PWS), I also
 want to have that button retrofitted. This button allows you to turn the system

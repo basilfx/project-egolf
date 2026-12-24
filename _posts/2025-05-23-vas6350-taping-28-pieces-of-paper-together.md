@@ -2,7 +2,7 @@
 layout: post
 title: "VAS6350: taping 28 pieces of paper together"
 date: 2025-05-23 00:00:00 +0200
-tags: rear-view-camera, vas6350, calibration
+tags: [rear-view-camera, vas6350, calibration]
 ---
 Tomorrow I will install the wiring for the new high-line rear view camera and
 the TPMS. Hopefully, it will go very smoothly. Today I prepared the necessary

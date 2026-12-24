@@ -2,7 +2,7 @@
 layout: post
 title: Swapping the key fob buttons
 date: 2025-06-05 00:00:00 +0200
-tags: key-fob, replacement
+tags: [key-fob, replacement]
 ---
 When I bought the vehicle, it was quite clear which of the two keys was used
 the most, even for a vehicle with keyless entry (KESSY). The buttons on one of

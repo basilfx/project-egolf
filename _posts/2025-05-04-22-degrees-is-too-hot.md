@@ -2,7 +2,7 @@
 layout: post
 title: 22 degrees is too hot
 date: 2025-05-04 00:00:00 +0200
-tags: hvac, vcds, coding
+tags: [hvac, vcds, coding]
 ---
 A small one. For reasons I do not understand, the e-Golf always resets the
 climate control temperature to 22 degrees Celsius. Is this more efficient?

@@ -2,7 +2,7 @@
 layout: post
 title: e-Sound system (part 4)
 date: 2025-08-23 00:00:00 +0200
-tags: e-sound, retrofit, pedestrian-warning, pws
+tags: [e-sound, retrofit, pedestrian-warning, pws]
 ---
 The e-Sound system is working fine, but I still had to intall the speaker in
 the front bumper area. I figured that it should be mounted close to the front

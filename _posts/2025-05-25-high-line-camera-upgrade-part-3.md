@@ -2,7 +2,7 @@
 layout: post
 title: High-line camera upgrade (part 3)
 date: 2025-05-25 00:00:00 +0200
-tags: rear-view-camera, retrofit
+tags: [rear-view-camera, retrofit, wiring, can-bus]
 ---
 [Yesterday][1] I finished installing two CAN bus wires for the new rear view
 camera. Today I continued the installation and was able to test it. It is not

@@ -2,7 +2,7 @@
 layout: post
 title: Tire pressure monitoring system (part 2)
 date: 2025-05-26 01:00:00 +0200
-tags: tpms, retrofit
+tags: [tpms, retrofit, 3d-printing]
 ---
 After having received a [fake][1] TPMS sensor, I ordered a second-hand version
 from a Tiguan. This time, I knew it would be a genuine one. The seller of the

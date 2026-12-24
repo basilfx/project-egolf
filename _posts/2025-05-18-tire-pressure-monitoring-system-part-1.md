@@ -2,7 +2,7 @@
 layout: post
 title: Tire pressure monitoring system (part 1)
 date: 2025-05-18 00:00:00 +0200
-tags: tpms, retrofit, odis-e
+tags: [tpms, retrofit, odis-e, 3d-printing, test-bench]
 ---
 The tire pressure monitoring system (TPMS) are something I frequently monitor
 on my primary vehicle. I have the impression that tire pressure is even more

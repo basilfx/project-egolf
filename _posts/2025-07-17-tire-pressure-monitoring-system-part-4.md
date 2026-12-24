@@ -2,7 +2,7 @@
 layout: post
 title: Tire pressure monitoring system (part 4)
 date: 2025-07-17 00:00:00 +0200
-tags: tpms, retrofit
+tags: [tpms, retrofit]
 ---
 I verified that the tire pressure monitoring system (TPMS) was capable of
 receiving updates of the new wheel sensors I bought from AliExpress. The only

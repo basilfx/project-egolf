@@ -2,6 +2,7 @@
 layout: post
 title: A flat battery within 24 hours
 date: 2025-05-02 00:00:00 +0200
+tags: [battery, charging, troubleshooting]
 ---
 Within 24 hours, the car had a flat battery, and that while charing. Around
 07:00 in the morning, the alarm sounded. I quickly grapped the remote, an shut

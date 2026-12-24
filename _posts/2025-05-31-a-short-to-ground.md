@@ -2,7 +2,7 @@
 layout: post
 title: A short to ground
 date: 2025-05-31 00:00:00 +0200
-tags: fault-finding, short-to-ground
+tags: [troubleshooting, short-to-ground, wiring]
 ---
 Whenever I modify the car, I am always concerned about making things worse.
 This was one such situation, but it turned out I was not at fault.

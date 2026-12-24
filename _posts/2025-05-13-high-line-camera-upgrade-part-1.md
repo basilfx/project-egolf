@@ -2,7 +2,7 @@
 layout: post
 title: High-line camera upgrade (part 1)
 date: 2025-05-13 01:00:00 +0200
-tags: rear-view-camera, retrofit, upgrade
+tags: [rear-view-camera, retrofit, upgrade, 3d-printing]
 ---
 Like other Volkswagen vehicles, the e-Golf has a retractable camera mounted
 inside the rear logo. Whenever you put it in reverse, the logo collapses and

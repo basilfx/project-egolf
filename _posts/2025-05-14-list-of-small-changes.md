@@ -2,7 +2,7 @@
 layout: post
 title: A list of small changes
 date: 2025-05-14 00:00:00 +0200
-tags: vcds, coding, adaptions
+tags: [vcds, coding, adaptions]
 ---
 This is a list of minor coding and adaption changes I applied since I own the
 car. I used VCDS to make these changes. I might add more changes in the future,

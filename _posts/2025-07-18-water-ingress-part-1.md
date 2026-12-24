@@ -2,7 +2,7 @@
 layout: post
 title: Water ingress (part 1)
 date: 2025-07-18 00:00:00 +0200
-tags: water-ingress, leaks, water
+tags: [water-ingress, leaks, water, trunk, repair]
 ---
 A few weeks ago, I noticed that the carpet in the trunk of my car was damp on
 the other side. Since I did not notice any water ingress traces, I figured it

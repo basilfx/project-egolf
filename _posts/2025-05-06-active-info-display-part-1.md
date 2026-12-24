@@ -2,7 +2,7 @@
 layout: post
 title: Active Info Display (part 1)
 date: 2025-05-06 00:00:00 +0200
-tags: retrofit, active-info-display
+tags: [retrofit, active-info-display, wiring]
 ---
 Back in 2017, the Golf 7 Facelift was introduced with the Active Info Display
 option. This is basically an instrument cluster which uses an LCD display

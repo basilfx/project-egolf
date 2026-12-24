@@ -2,7 +2,7 @@
 layout: post
 title: CarPlay navigation and AID navigation
 date: 2025-09-09 00:00:00 +0200
-tags: active-info-display, carplay, navigation, mib2-toolbox
+tags: [active-info-display, carplay, navigation, mib2-toolbox, infotainment]
 ---
 I never understood why the Active Info Display (AID) does not show navigation
 map when Apple CarPlay has navigation active. When that is the case, it simply

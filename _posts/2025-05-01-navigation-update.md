@@ -2,7 +2,7 @@
 layout: post
 title: Navigation update
 date: 2025-05-01 01:00:00 +0200
-tags: navigation, firmware-update
+tags: [navigation, firmware-update, infotainment]
 ---
 The first change I made to the car was updating the navigation system—both the
 firmware and the maps, and while I was at it, I also updated the speed cameras

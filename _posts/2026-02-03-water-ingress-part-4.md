@@ -2,7 +2,7 @@
 layout: post
 title: Water ingress (part 4)
 date: 2026-02-03 00:00:00 +0100
-tags: water-ingress, leaks, water
+tags: [water-ingress, leaks, water, trunk, repair, warranty]
 ---
 Repair of the water ingress at the local dealer was scheduled for the beginning
 of February. I handed over all my findings I had documented in the previous

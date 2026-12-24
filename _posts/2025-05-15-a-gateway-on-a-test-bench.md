@@ -2,7 +2,7 @@
 layout: post
 title: A gateway on a test bench
 date: 2025-05-15 00:00:00 +0200
-tags: test-bench
+tags: [test-bench, gateway, can-bus]
 ---
 Our primary car steers significantly stiffer than the e-Golf. This is something
 I could change using VCDS by adjusting it to a different value. However, on

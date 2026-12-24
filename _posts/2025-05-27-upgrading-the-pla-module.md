@@ -2,7 +2,7 @@
 layout: post
 title: Upgrading the PLA module
 date: 2025-05-27 00:00:00 +0200
-tags: pla, parking-assist, upgrade
+tags: [pla, parking-assist, upgrade, odis-e]
 ---
 My e-Golf has a PLA 3.0 module (German for Parklenkassistent) with 12 sensors
 to cover the full circumference of the vehicle It can park itself, which is a

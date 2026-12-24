@@ -2,7 +2,7 @@
 layout: post
 title: Ambient lighting (part 1)
 date: 2025-07-05 00:00:00 +0200
-tags: retrofit, ambient-lighting
+tags: [retrofit, ambient-lighting, wiring, interior]
 ---
 This part technically already started, because I did some experiments when I
 [tested][1] the new LED footwell lights. But actual work on the car started

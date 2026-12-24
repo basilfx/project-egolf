@@ -2,7 +2,7 @@
 layout: post
 title: 12 V battery replacement
 date: 2025-05-12 01:00:00 +0200
-tags: battery, maintenance, replacement
+tags: [battery, maintenance, replacement, vcds, coding]
 ---
 As mentioned in the previous post, I already had plans to replace the 12 V
 battery of my car. The current one was still the one from the factory, and was

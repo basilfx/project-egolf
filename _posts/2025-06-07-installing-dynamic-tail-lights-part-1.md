@@ -2,7 +2,7 @@
 layout: post
 title: Installing dynamic tail lights (part 1)
 date: 2025-06-07 00:00:00 +0200
-tags: tail-lights, dynamic, retrofit
+tags: [tail-lights, dynamic, retrofit, wiring]
 ---
 The dynamic tail lights are one of the features that really stand out. I really
 like how they add depth to the car. My e-Golf does not have these lights, but

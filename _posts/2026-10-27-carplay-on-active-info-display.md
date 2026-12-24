@@ -2,7 +2,7 @@
 layout: post
 title: CarPlay on Active Info Display
 date: 2026-10-27 00:00:00 +0100
-tags: active-info-display, carplay, retrofit
+tags: [active-info-display, carplay, retrofit, infotainment, navigation]
 ---
 A while ago, I [enabled][1] the native navigation map on the Active Info
 Display (AID) while CarPlay navigation is active. That works great, but it is

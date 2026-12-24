@@ -2,7 +2,7 @@
 layout: post
 title: ESC button (part 1)
 date: 2025-05-29 00:00:00 +0200
-tags: esc, asr, button, retrofit
+tags: [esc, asr, button, retrofit, coding]
 ---
 Another retrofit where I probably have more joy in doing all the research then
 actually using it. But I also like to have more buttons in the center console.

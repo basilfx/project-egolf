@@ -2,7 +2,7 @@
 layout: post
 title: A new body control module (part 1)
 date: 2025-05-21 00:00:00 +0200
-tags: bcm, test-bench, odis-s, ambient-lighting
+tags: [bcm, test-bench, odis-s, ambient-lighting, odis-e, firmware-update]
 ---
 The body control module (BCM) connects to many sensors, actuators, and lights
 within the vehicle. They come in different tiers, such as low-line,

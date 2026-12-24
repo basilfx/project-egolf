@@ -2,7 +2,7 @@
 layout: post
 title: Door hinge covers
 date: 2025-05-07 00:00:00 +0200
-tags: exterior
+tags: [exterior, retrofit]
 ---
 A small one, and one you will probably never notice.
 

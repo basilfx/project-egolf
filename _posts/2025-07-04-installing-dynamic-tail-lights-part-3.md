@@ -2,7 +2,7 @@
 layout: post
 title: Installing dynamic tail lights (part 3)
 date: 2025-07-04 00:00:00 +0200
-tags: tail-lights, dynamic, retrofit
+tags: [tail-lights, dynamic, retrofit, wiring, odis-s, coding, bcm, autoscan]
 ---
 Well, this escalated quickly. From 'idea' to 'execution' in less than a month.
 This week I had some time off, and during a heat wave in The Netherlands, I

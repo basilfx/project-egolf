@@ -2,7 +2,7 @@
 layout: post
 title: Rubber grommet improvements
 date: 2026-09-28 00:00:00 +0200
-tags: trunk, rubber-grommet
+tags: [trunk, rubber-grommet, 3d-printing, water-ingress]
 ---
 There was just one piece of interior trim that I needed to install back after
 the water ingress debacle: the ceiling trim in the trunk. I did not do this yet

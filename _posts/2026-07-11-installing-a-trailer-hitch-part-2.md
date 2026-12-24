@@ -2,7 +2,7 @@
 layout: post
 title: Installing a trailer hitch (part 2)
 date: 2026-07-11 00:00:00 +0200
-tags: trailer-hitch, towing, retrofit
+tags: [trailer-hitch, towing, retrofit, coding]
 ---
 In the previous part I prepared the installation of the trailer hitch. The last
 thing to do was to mount the actual hitch. The trailer hitch replaces the rear

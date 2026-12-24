@@ -2,7 +2,7 @@
 layout: post
 title: Broken charge port
 date: 2025-12-09 00:00:00 +0100
-tags: charge-port, repair
+tags: [charge-port, repair, charging, warranty]
 ---
 Yesterday, the charge port of the e-Golf broke. Last Friday, I was unable to
 remove the plug from the car, but eventually I managed to get it out. Then on

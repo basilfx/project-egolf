@@ -2,7 +2,7 @@
 layout: post
 title: Charger investigation
 date: 2025-05-08 00:00:00 +0200
-tags: charging, troubleshooting
+tags: [charging, troubleshooting, battery]
 ---
 Since I had a flat battery, I did not dare to charge the car overnight. But
 during this weekend, I noticed odd behavior with the car and/or charger. This

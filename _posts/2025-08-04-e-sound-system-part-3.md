@@ -2,7 +2,7 @@
 layout: post
 title: e-Sound system (part 3)
 date: 2025-08-04 00:00:00 +0200
-tags: e-sound, retrofit, pedestrian-warning, pws
+tags: [e-sound, retrofit, pedestrian-warning, pws, button, troubleshooting]
 ---
 Last week I had the time to finish the majority of the wiring that was needed
 to finish the many ongoing retrofits. After this, I could finally test the

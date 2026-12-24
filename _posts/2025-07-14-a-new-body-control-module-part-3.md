@@ -2,7 +2,7 @@
 layout: post
 title: A new body control module (part 3)
 date: 2025-07-14 00:00:00 +0200
-tags: bcm, test-bench, odis-s, ambient-lighting
+tags: [bcm, odis-s, ambient-lighting, key-fob, component-protection]
 ---
 Yesterday I enabled [predictive-ACC][1] (pACC), for which I needed ODIS-S with
 online access to remove component protection. I needed to do the same when
