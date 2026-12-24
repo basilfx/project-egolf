@@ -1,11 +1,16 @@
-
+{% comment %}
+    The browser uses the first source that matches, so the largest one has to
+    come first. Screens smaller than every source use the smallest version.
+    The height is limited, so that portrait images fit on the screen.
+{% endcomment %}
+{% assign smallest = resized | first %}
 <figure style="text-align: center;">
     <a href="{{ site.baseurl }}/{{ path }}">
         <picture>
-            {% for i in resized %}
+            {% for i in resized reversed %}
                 <source media="(min-width: {{ i.width }}px)" srcset="{{ site.baseurl }}/{{ i.path }}">
             {% endfor %}
-            <img src="{{ site.baseurl }}/{{ path }}" alt="{{ alt }}">
+            <img src="{{ site.baseurl }}/{{ smallest.path | default: path }}" alt="{{ alt }}" style="max-height: 100vh;">
         </picture>
     </a>
     <figcaption>{{ alt }}</figcaption>
