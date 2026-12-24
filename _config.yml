@@ -2,7 +2,9 @@ title: Project e-Golf
 description: >-
   Build log for modifying my Volkswagen e-Golf.
 baseurl: "/project-egolf"
-url: ""
+url: "https://basilfx.github.io"
+
+timezone: "Europe/Amsterdam"
 
 remote_theme: "jekyll/minima@4de3223"
 
