@@ -26,7 +26,7 @@ The blog is now available at <http://localhost:4000/project-egolf/>. The first
 build takes about a minute, because all images have to be resized.
 
 Posts are in `_posts`, and their images are in `assets/posts`. Every push to
-`master` is published automatically using GitHub Actions.
+`main` is published automatically using GitHub Actions.
 
 ## License
 The work in this repository is covered by CC BY-NC-SA 4.0. See the `LICENSE.md`
